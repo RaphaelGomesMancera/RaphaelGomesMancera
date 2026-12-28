@@ -4,6 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphaelgomesmancera/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raphaelgomes.desenvolvedor@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511960837887)
 
 ---
 
@@ -60,7 +61,7 @@ Recém-formado em **Análise e Desenvolvimento de Sistemas (FIAP)** e atuando co
 ### 📫 Contato
 - 📍 Continental – SP
 - ✉️ raphaelgomes.desenvolvedor@gmail.com
-- 📞 (11) 96083-7887
+- 📞 WhatsApp: [(11) 96083-7887](https://wa.me/5511960837887)
 - 🔗 LinkedIn: [linkedin.com/in/raphaelgomesmancera](https://www.linkedin.com/in/raphaelgomesmancera/)
 - 🔗 GitHub: [github.com/RaphaelGomesMancera](https://github.com/RaphaelGomesMancera)
 
