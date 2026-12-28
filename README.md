@@ -3,13 +3,12 @@
 **Desenvolvedor Jr | Formado em ADS pela FIAP | Foco em entregar soluções reais**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphaelgomesmancera/)
-[![Portfolio](https://img.shields.io/badge/Projeto_no_Ar-Manto_da_Bola-D4AF37?style=for-the-badge&logo=google-chrome&logoColor=black)](https://mantodabola.com.br/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raphaelgomes.desenvolvedor@gmail.com)
 
 ---
 
 ### 🎯 Sobre mim
-Recém-formado em **Análise e Desenvolvimento de Sistemas (FIAP)** e atuando como **Analista de Suporte na Kalendae**, em transição para **Desenvolvedor Jr**. Tenho experiência prática entendendo a dor real do usuário em produção e transformando ideias em código — como no meu próprio e-commerce no ar ([mantodabola.com.br](https://mantodabola.com.br/)).
+Recém-formado em **Análise e Desenvolvimento de Sistemas (FIAP)** e atuando como **Analista de Suporte na Kalendae**, em transição para **Desenvolvedor Jr**. Tenho experiência prática entendendo a dor real do usuário em produção e transformando ideias em código, unindo visão de negócio, interface e back-end.
 
 ### 💼 Experiência
 - **Analista de Suporte** — Kalendae *(out/2026 – o momento | São Paulo, SP)*
@@ -27,11 +26,13 @@ Recém-formado em **Análise e Desenvolvimento de Sistemas (FIAP)** e atuando co
 - **Design & UX:** Figma
 
 ### 📌 Projetos em Destaque
-- **[Manto da Bola — E-commerce](https://github.com/RaphaelGomesMancera/manto-da-bola-ecommerce)** ([Ver no ar](https://mantodabola.com.br/)) — Loja completa de camisas de futebol com catálogo dinâmico, carrinho, cálculo automático de combos promocionais, integração com WhatsApp e painel de gestão via Supabase.
+- **[Dashboard Financeiro — FinFlow](https://github.com/RaphaelGomesMancera/dashboard-financeiro-finflow)** — Aplicação em JavaScript voltada para controle e visualização de dados financeiros.
+- **[Climetria — Previsão do Tempo](https://github.com/RaphaelGomesMancera/climetria-previsao-tempo)** — Aplicação web em JavaScript para consulta e exibição de dados climáticos.
+- **[Sonora Music App](https://github.com/RaphaelGomesMancera/sonora-music-app)** — Aplicação interativa de música desenvolvida em JavaScript.
+- **[Sistema de Login (Portfólio)](https://github.com/RaphaelGomesMancera/sistema-login-portfolio)** — Interface e fluxo de autenticação desenvolvidos em JavaScript.
+- **[Manto da Bola — E-commerce](https://github.com/RaphaelGomesMancera/manto-da-bola-ecommerce)** ([Ver no ar](https://mantodabola.com.br/)) — Loja completa de camisas de futebol com catálogo dinâmico, carrinho, combos e painel de gestão via Supabase.
 - **4 Wheels App** — Diagnóstico automotivo via OBD2 com IA e GPS, focado em usabilidade (heurísticas de Nielsen).
 - **Hospital das Clínicas Chatbot** — Fluxo de agendamento/cancelamento com integração Telegram/Webchat (STT/TTS).
-- **Lava-Rápido Website (Next.js)** — Site responsivo com formulário de pedidos e cards interativos.
-- **Sistema de Cadastro de Produtos** — Aplicação em C#/.NET para cálculo de custos, descontos e análise de valor final.
 
 ### 📜 Certificações
 
