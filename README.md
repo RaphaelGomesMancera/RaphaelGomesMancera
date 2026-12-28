@@ -1,96 +1,69 @@
-<!--
-DICA: renomeie seu repositório para ser exatamente o seu usuário do GitHub (ex.: github.com/RaphaelGomesMancera/RaphaelGomesMancera)
-e coloque este arquivo como README.md na raiz. Ele vira a capa do seu perfil.
--->
+# Olá! Eu sou o Raphael Gomes Mancera 👋
 
-<h1 align="center">Olá! Eu sou o Raphael Gomes Mancera 👋</h1>
+**Desenvolvedor Jr | Formado em ADS pela FIAP | Foco em entregar soluções reais**
 
-<p align="center">
-  Dev Full Stack em formação | Entrega ágil e foco no cliente
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/raphael-gomes-mancera-0927b8364" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:raphaelgomesmanceraiphone@gmail.com">
-    <img src="https://img.shields.io/badge/Email-raphaelgomesmanceraiphone%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://github.com/RaphaelGomesMancera" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-RaphaelGomesMancera-181717?logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <img src="https://img.shields.io/badge/Continental%20%E2%80%93%20SP-555?logo=google-maps&logoColor=white" alt="Localização">
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphaelgomesmancera/)
+[![Portfolio](https://img.shields.io/badge/Projeto_no_Ar-Manto_da_Bola-D4AF37?style=for-the-badge&logo=google-chrome&logoColor=black)](https://mantodabola.com.br/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raphaelgomes.desenvolvedor@gmail.com)
 
 ---
 
-## 🎯 Objetivo
-Atuar como desenvolvedor **Full Stack** em ambiente ágil, aplicando boas práticas de programação para garantir soluções eficazes e experiências positivas para o cliente. Quero crescer em uma equipe inovadora, contribuindo com **desenvolvimento front-end e back-end** e com o **diagnóstico e a melhoria contínua de sistemas**.
+### 🎯 Sobre mim
+Recém-formado em **Análise e Desenvolvimento de Sistemas (FIAP)** e atuando como **Analista de Suporte na Kalendae**, em transição para **Desenvolvedor Jr**. Tenho experiência prática entendendo a dor real do usuário em produção e transformando ideias em código — como no meu próprio e-commerce no ar ([mantodabola.com.br](https://mantodabola.com.br/)).
 
-## 🎓 Formação
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas – FIAP Paulista**  
-  Início: **2025** · Conclusão prevista: **dez/2026**
+### 💼 Experiência
+- **Analista de Suporte** — Kalendae *(out/2026 – o momento | São Paulo, SP)*
+  - Diagnóstico e resolução de incidentes, atendimento direto a usuários e equipes internas, documentação de processos e melhoria contínua de sistemas.
 
-## 💼 Experiência
-**Suporte Técnico – ManceraIT (6 meses)**  
-- Diagnóstico e resolução de incidentes (nível 1 e 2) com foco em rápida recuperação de sistemas.  
-- Atendimento a clientes e equipes internas com comunicação clara e empática.  
-- Documentação de processos e propostas de melhoria que aumentaram a eficiência do suporte.
+### 🎓 Formação
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — FIAP Paulista *(jan/2025 – dez/2026)*
+  - Projetos práticos em Java/Spring Boot (REST, JPA/Hibernate, SQL/Oracle) e React/Next.js (TypeScript, HTML/CSS).
 
-## 🛠️ Tecnologias
-**Linguagens & Frameworks:** Java (DDD), Python, Flutter (integrações com câmera), HTML, CSS, JavaScript/TypeScript  
-**Bancos de Dados:** SQL, Oracle, BRModelo, Oracle Data Modeler  
-**DevOps & Ferramentas:** Git & GitHub, Docker, Jira, Postman  
-**Metodologias:** Scrum, Kanban, Engenharia de Software, Business Model  
-**Outros:** Figma, IA & Chatbots
+### 🛠️ Tecnologias & Ferramentas
+- **Front-end:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js
+- **Back-end & Dados:** Java (OOP / Spring Boot / Spring Data), Python, SQL, Oracle, Neo4j, Redis, Supabase
+- **IA & Engenharia de Contexto:** RAG, LangChain, Busca Vetorial (RedisVL)
+- **DevOps & Metodologias:** Git, GitHub, GitHub Pages, Docker, Jira, Postman, Scrum, Kanban
+- **Design & UX:** Figma
 
-## 📌 Projetos em Destaque
+### 📌 Projetos em Destaque
+- **[Manto da Bola — E-commerce](https://github.com/RaphaelGomesMancera/manto-da-bola-ecommerce)** ([Ver no ar](https://mantodabola.com.br/)) — Loja completa de camisas de futebol com catálogo dinâmico, carrinho, cálculo automático de combos promocionais, integração com WhatsApp e painel de gestão via Supabase.
 - **4 Wheels App** — Diagnóstico automotivo via OBD2 com IA e GPS, focado em usabilidade (heurísticas de Nielsen).
-- **Tips Generator** -App com design moderno seguindo a paleta de cores institucional (Light Mode), focado em usabilidade e experiência do usuário.
-- **Sistema de Cadastro de Produtos** — Aplicação em C#/.NET para cálculo de custos, aplicação de descontos e identificação do produto com maior valor final.
-- **Sistema de Reservas de Passagens Aéreas** — CRUD completo, consultas otimizadas e modelagem em BRModelo.  
-- **Fábrica de Móveis Madeira de Lei** — Controle de produção: requisitos → modelo físico.  
-- **Hospital das Clínicas Chatbot** — Agendamento/cancelamento + integração Telegram/Webchat (STT/TTS).  
-- **SafeLink – Comunicação em Desastres** — Backlog no Jira, protótipo no Figma e vídeo pitch.  
-- **Speed Flying Safety** — Informatização de aeroportos regionais com BMC e Design Thinking (anos 80).  
-- **Lava-Rápido Website (Next.js)** — Site responsivo com formulário de pedidos e cards interativos.  
-- **Previsão baseada no IDH** — Análise estatística e modelagem preditiva (Google Colab).  
+- **Hospital das Clínicas Chatbot** — Fluxo de agendamento/cancelamento com integração Telegram/Webchat (STT/TTS).
+- **Lava-Rápido Website (Next.js)** — Site responsivo com formulário de pedidos e cards interativos.
+- **Sistema de Cadastro de Produtos** — Aplicação em C#/.NET para cálculo de custos, descontos e análise de valor final.
 
+### 📜 Certificações
 
-## 📜 Certificados
-- DevOps – FIAP (2025)  
-- Flutter: Integrações com a Câmera – Alura (2025)  
-- Formação Social e Sustentabilidade – FIAP (2025)  
-- Git & GitHub: Compartilhando e Colaborando – Alura (2025)  
-- Praticando Java: Condicionais If/Else – Alura (2025)  
-- Praticando Java: Variáveis e Tipos – Alura (2025)  
-- Formação Figma – Alura (2025)
+**IA, Dados & Back-end (2026)**
+- Laboratório | Engenharia de Contexto com Redis e LangChain — Redis *(out/2026)*
+- Laboratório | Crie um chatbot RAG — Redis *(out/2026)*
+- Laboratório | Busca vetorial com RedisVL — Redis *(out/2026)*
+- Introdução ao Redis para IA — Redis *(out/2026)*
+- Building Neo4j Applications with Spring Data — Neo4j *(set/2026)*
+- Inteligência Artificial Responsável — FIAP *(set/2026)*
+- Inteligência Artificial e Computacional — FIAP *(ago/2026)*
 
-## 🌟 Soft Skills
-Comunicação assertiva e atendimento empático · Diagnóstico rápido e analítico · Trabalho em equipe e proatividade · Aprendizado contínuo e adaptação
+**DevOps, Desenvolvimento & Design (2025)**
+- DevOps — FIAP *(ago/2025)*
+- Formação Social e Sustentabilidade — FIAP *(ago/2025)*
+- Git e GitHub: compartilhando e colaborando em projetos — Alura *(ago/2025)*
+- Praticando Java: condicionais if e else — Alura *(ago/2025)*
+- Praticando Java: variáveis e tipos — Alura *(ago/2025)*
+- Flutter: integrações com a câmera — Alura *(ago/2025)*
+- Formação Figma — Alura *(mai/2025)*
 
-## 🌐 Idiomas
-- **Inglês Intermediário:** leitura e escrita fluentes; boa compreensão oral.  
-- **Curso:** Yázigi São Francisco — + 1 ano
+### 🌐 Idiomas
+- **Inglês:** Intermediário (leitura e escrita fluentes, boa compreensão oral)
 
----
-
-## 📫 Contato
-- 📍 Continental – SP  
-- ✉️ **raphaelgomesmanceraiphone@gmail.com**  
-- 📞 **(11) 96083-7887**  
-- 🔗 **LinkedIn:** https://www.linkedin.com/in/raphael-gomes-mancera-0927b8364  
-- 🔗 **GitHub:** https://github.com/RaphaelGomesMancera
+### 📫 Contato
+- 📍 Continental – SP
+- ✉️ raphaelgomes.desenvolvedor@gmail.com
+- 📞 (11) 96083-7887
+- 🔗 LinkedIn: [linkedin.com/in/raphaelgomesmancera](https://www.linkedin.com/in/raphaelgomesmancera/)
+- 🔗 GitHub: [github.com/RaphaelGomesMancera](https://github.com/RaphaelGomesMancera)
 
 ---
 
-<!-- Widgets: username ajustado -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RaphaelGomesMancera&show_icons=true&hide_title=true&rank_icon=github" alt="GitHub Stats">
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RaphaelGomesMancera" alt="GitHub Streak">
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaphaelGomesMancera&layout=compact" alt="Top Languages">
-</p>
-
-<!-- Fim -->
+### 📊 Atividade no GitHub
+![GitHub Streak](https://streak-stats.demolab.com/?user=RaphaelGomesMancera&theme=dark&hide_border=true)
